@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "generated_utc": "2026-12-24T23:42:48+00:00",
+ "generated_awst": "2026-12-25 07:42",
+ "market": {
+  "state": "closed",
+  "ny_time": "2026-12-24 18:42",
+  "note": "US market closed"
+ },
+ "source": "Yahoo Finance via yfinance (quotes may be delayed)",
+ "prices": {
+  "GLD": {
+   "last": 332.44,
+   "time_utc": "2026-12-24T21:00:00+00:00",
+   "time_awst": "Fri 25 Dec 05:00",
+   "prev_close": 331.31,
+   "chg_pct": 0.00341
+  },
+  "SLV": {
+   "last": 38.3,
+   "time_utc": "2026-12-24T21:00:00+00:00",
+   "time_awst": "Fri 25 Dec 05:00",
+   "prev_close": 37.86,
+   "chg_pct": 0.01162
+  },
+  "NVDA": {
+   "last": 141.83,
+   "time_utc": "2026-12-24T21:00:00+00:00",
+   "time_awst": "Fri 25 Dec 05:00",
+   "prev_close": 140.81,
+   "chg_pct": 0.00724
+  },
+  "SPY": {
+   "last": 740.23,
+   "time_utc": "2026-12-24T21:00:00+00:00",
+   "time_awst": "Fri 25 Dec 05:00",
+   "prev_close": 734.44,
+   "chg_pct": 0.00788
+  },
+  "QQQ": {
+   "last": 680.84,
+   "time_utc": "2026-12-24T21:00:00+00:00",
+   "time_awst": "Fri 25 Dec 05:00",
+   "prev_close": 677.26,
+   "chg_pct": 0.00529
+  },
+  "TLT": {
+   "last": 79.67,
+   "time_utc": "2026-12-24T21:00:00+00:00",
+   "time_awst": "Fri 25 Dec 05:00",
+   "prev_close": 79.89,
+   "chg_pct": -0.00275
+  },
+  "IEF": {
+   "last": 90.73,
+   "time_utc": "2026-12-24T21:00:00+00:00",
+   "time_awst": "Fri 25 Dec 05:00",
+   "prev_close": 90.75,
+   "chg_pct": -0.00022
+  },
+  "UUP": {
+   "last": 29.68,
+   "time_utc": "2026-12-24T21:00:00+00:00",
+   "time_awst": "Fri 25 Dec 05:00",
+   "prev_close": 29.75,
+   "chg_pct": -0.00235
+  },
+  "USO": {
+   "last": 136.02,
+   "time_utc": "2026-12-24T21:00:00+00:00",
+   "time_awst": "Fri 25 Dec 05:00",
+   "prev_close": 137.47,
+   "chg_pct": -0.01055
+  },
+  "CPER": {
+   "last": 32.75,
+   "time_utc": "2026-12-24T21:00:00+00:00",
+   "time_awst": "Fri 25 Dec 05:00",
+   "prev_close": 32.62,
+   "chg_pct": 0.00399
+  },
+  "COPX": {
+   "last": 61.24,
+   "time_utc": "2026-12-24T21:00:00+00:00",
+   "time_awst": "Fri 25 Dec 05:00",
+   "prev_close": 61.19,
+   "chg_pct": 0.00082
+  },
+  "BIL": {
+   "last": 91.32,
+   "time_utc": "2026-12-24T21:00:00+00:00",
+   "time_awst": "Fri 25 Dec 05:00",
+   "prev_close": 91.28,
+   "chg_pct": 0.00044
+  }
+ },
+ "account": {
+  "ledger_last_bar": "2026-11-27",
+  "cash": 477.69,
+  "positions": [
+   {
+    "ticker": "USO",
+    "shares": 0.855,
+    "last": 136.02,
+    "value": 116.3
+   },
+   {
+    "ticker": "SPY",
+    "shares": 0.2599,
+    "last": 740.23,
+    "value": 192.39
+   },
+   {
+    "ticker": "QQQ",
+    "shares": 0.2166,
+    "last": 680.84,
+    "value": 147.47
+   }
+  ],
+  "equity_mark": 933.85,
+  "equity_ledger_close": 925.7828,
+  "pending_orders": 0,
+  "note": "Read-only mark of the paper ledger; fills are booked by the daily run, not here."
+ }
+}
